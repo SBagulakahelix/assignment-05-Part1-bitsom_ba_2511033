@@ -1,0 +1,5 @@
+Experiment,Neurons L1,Neurons L2,LR,Batch Size,Epochs,Test Accuracy
+Baseline,32,16,0.001,32,50,0.9775
+Exp 1 (Wider Network),64,32,0.001,32,50,0.975
+Exp 2 (Higher Learning Rate),32,16,0.01,32,50,0.97
+Exp 3 (More Epochs & Larger Batch),32,16,0.001,64,100,0.975
